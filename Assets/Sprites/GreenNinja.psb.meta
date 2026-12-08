@@ -113,27 +113,27 @@ ScriptedImporter:
     spriteBone:
     - name: ManoDer
       guid: 62682ecad90d2cd46998f56b4a84a093
-      position: {x: 287.05295, y: -0.00010283853, z: 0}
-      rotation: {x: 0, y: 0, z: 0.0035463108, w: 0.99999374}
-      length: 129.16556
+      position: {x: 287.05298, y: 0.0000037417412, z: 0}
+      rotation: {x: 0, y: 0, z: 0.0035463984, w: 0.9999937}
+      length: 129.16554
       parentId: 1
       color:
         serializedVersion: 2
         rgba: 4278255488
     - name: BrazoDer2
       guid: c7e1c6b185c292c41a17077a02d848dc
-      position: {x: 278.94675, y: 0.00021712306, z: 0}
-      rotation: {x: 0, y: 0, z: 0.19566865, w: 0.9806701}
-      length: 287.05295
+      position: {x: 278.94678, y: -0.00023784989, z: 0}
+      rotation: {x: 0, y: 0, z: 0.19566819, w: 0.98067015}
+      length: 287.05298
       parentId: 2
       color:
         serializedVersion: 2
         rgba: 4278223103
     - name: BrazoDer1
       guid: b618a204e95fbcf47b1753ba78a1b5e0
-      position: {x: 173.11377, y: 702.75574, z: 0}
-      rotation: {x: 0, y: 0, z: 0.78166413, w: -0.62369967}
-      length: 278.9469
+      position: {x: 173.11377, y: 702.7556, z: 0}
+      rotation: {x: 0, y: 0, z: 0.78166384, w: -0.6237001}
+      length: 278.94687
       parentId: -1
       color:
         serializedVersion: 2
@@ -844,25 +844,25 @@ ScriptedImporter:
     spriteBone:
     - name: PieIzq2
       guid: a74f117306f21cf4c804f1942d95b886
-      position: {x: 57.775333, y: 0.00006917747, z: 0}
-      rotation: {x: 0, y: 0, z: 0.47416002, w: 0.88043875}
-      length: 76.489586
+      position: {x: 57.77534, y: 0.00014087498, z: 0}
+      rotation: {x: 0, y: 0, z: 0.4741601, w: 0.8804386}
+      length: 76.48956
       parentId: 1
       color:
         serializedVersion: 2
         rgba: 4286578432
     - name: PieIzq1
       guid: 47988efa9f03e194889369aa268b4621
-      position: {x: 293.54532, y: 0.0000016212557, z: 0}
-      rotation: {x: 0, y: 0, z: 0.27874392, w: 0.9603655}
-      length: 57.775253
+      position: {x: 293.54535, y: -0.000028895023, z: 0}
+      rotation: {x: 0, y: 0, z: 0.27874374, w: 0.9603656}
+      length: 57.775288
       parentId: 2
       color:
         serializedVersion: 2
         rgba: 4278255488
     - name: PiernaIzq2
       guid: a4f0e505ab38b7c4e8b014804d4f02f2
-      position: {x: 301.5064, y: 0.0000259754, z: 0}
+      position: {x: 301.50638, y: 0.000024572966, z: 0}
       rotation: {x: 0, y: 0, z: 0.018377127, w: 0.9998312}
       length: 293.54517
       parentId: 3
@@ -873,7 +873,7 @@ ScriptedImporter:
       guid: 2470d7da602ff8b4eae6428ea77b774e
       position: {x: -49.587967, y: -129.61906, z: 0}
       rotation: {x: 0, y: 0, z: 0.99973583, w: 0.022983603}
-      length: 301.5065
+      length: 301.50647
       parentId: 4
       color:
         serializedVersion: 2
@@ -890,16 +890,16 @@ ScriptedImporter:
     - name: Spine1
       guid: dcc57982a4751694fb0714efbac2f97b
       position: {x: 181.1235, y: -0.00000024553117, z: 0}
-      rotation: {x: 0, y: 0, z: -0.0030099591, w: 0.99999547}
-      length: 210.2591
+      rotation: {x: 0, y: 0, z: -0.003005028, w: 0.9999955}
+      length: 210.25912
       parentId: 4
       color:
         serializedVersion: 2
         rgba: 4278255615
     - name: Spine2
       guid: ff6b03fba07f7684f89ba4af8193e2b7
-      position: {x: 210.25911, y: -0.000064957785, z: 0}
-      rotation: {x: 0, y: 0, z: -0.02792291, w: 0.99961007}
+      position: {x: 210.25912, y: -0.00213221, z: 0}
+      rotation: {x: 0, y: 0, z: -0.027927715, w: 0.99960995}
       length: 143.39996
       parentId: 5
       color:
@@ -907,8 +907,8 @@ ScriptedImporter:
         rgba: 4278255360
     - name: Cuello
       guid: 66d3b6ae9ae75f142817781e0dc6d001
-      position: {x: 143.39995, y: -0.000036378155, z: 0}
-      rotation: {x: 0, y: 0, z: -0.1080018, w: 0.9941507}
+      position: {x: 143.39993, y: -0.000070332186, z: 0}
+      rotation: {x: 0, y: 0, z: -0.108002104, w: 0.9941507}
       length: 64.546715
       parentId: 6
       color:
@@ -916,8 +916,8 @@ ScriptedImporter:
         rgba: 4294967040
     - name: Cabeza
       guid: 8bb59378c553a454a89659fb40def5f4
-      position: {x: 64.54671, y: -0.000026162339, z: 0}
-      rotation: {x: 0, y: 0, z: 0.22625728, w: 0.9740676}
+      position: {x: 64.546776, y: 0.000012513057, z: 0}
+      rotation: {x: 0, y: 0, z: 0.22625744, w: 0.97406757}
       length: 707.74744
       parentId: 7
       color:
@@ -927,33 +927,33 @@ ScriptedImporter:
       guid: 49c162b21978c48438721065f94b1448
       position: {x: -65.69047, y: 142.16127, z: 0}
       rotation: {x: 0, y: 0, z: -0.99936587, w: 0.03560633}
-      length: 304.16083
+      length: 304.16086
       parentId: 4
       color:
         serializedVersion: 2
         rgba: 4278255615
     - name: PiernaDer2
       guid: 356cf2e9aa82a834bb85e2658878b453
-      position: {x: 304.1608, y: 0.000101528385, z: 0}
+      position: {x: 304.16083, y: 0.00016023692, z: 0}
       rotation: {x: 0, y: 0, z: -0.028229663, w: 0.9996015}
-      length: 278.09982
+      length: 278.09985
       parentId: 9
       color:
         serializedVersion: 2
         rgba: 4278255360
     - name: PieDer1
       guid: ab9939b2cc376134da03d73498ec72ea
-      position: {x: 278.0998, y: 0.00018772641, z: 0}
-      rotation: {x: 0, y: 0, z: 0.26072094, w: 0.9654143}
-      length: 55.262466
+      position: {x: 278.09982, y: 0.00018681886, z: 0}
+      rotation: {x: 0, y: 0, z: 0.26072118, w: 0.9654142}
+      length: 55.26251
       parentId: 10
       color:
         serializedVersion: 2
         rgba: 4294967040
     - name: PieDer2
       guid: f4d26ae844f23bb4c8e6a02a53b314ab
-      position: {x: 55.26249, y: 0.000028823035, z: 0}
-      rotation: {x: 0, y: 0, z: 0.49510255, w: 0.8688346}
+      position: {x: 55.262497, y: -0.000011350633, z: 0}
+      rotation: {x: 0, y: 0, z: 0.49510247, w: 0.8688346}
       length: 81.925896
       parentId: 11
       color:
@@ -1003,7 +1003,7 @@ ScriptedImporter:
         boneIndex3: 4
     - position: {x: 586.5, y: 267.711}
       boneWeight:
-        weight0: 0.99999994
+        weight0: 1
         weight1: 0
         weight2: 0
         weight3: 0
@@ -1013,7 +1013,7 @@ ScriptedImporter:
         boneIndex3: 4
     - position: {x: 588.63904, y: 279.451}
       boneWeight:
-        weight0: 0.99999994
+        weight0: 1
         weight1: 0
         weight2: 0
         weight3: 0
@@ -1043,7 +1043,7 @@ ScriptedImporter:
         boneIndex3: 4
     - position: {x: 592.74, y: 530.006}
       boneWeight:
-        weight0: 0.99999994
+        weight0: 1
         weight1: 0
         weight2: 0
         weight3: 0
@@ -1051,7 +1051,7 @@ ScriptedImporter:
         boneIndex1: 4
         boneIndex2: 4
         boneIndex3: 4
-    - position: {x: 594.00903, y: 612.011}
+    - position: {x: 587.5952, y: 624.8388}
       boneWeight:
         weight0: 1
         weight1: 0
@@ -1103,7 +1103,7 @@ ScriptedImporter:
         boneIndex3: 4
     - position: {x: 627.015, y: 967.032}
       boneWeight:
-        weight0: 0.99999994
+        weight0: 1
         weight1: 0
         weight2: 0
         weight3: 0
@@ -1113,7 +1113,7 @@ ScriptedImporter:
         boneIndex3: 4
     - position: {x: 651.16504, y: 1041.481}
       boneWeight:
-        weight0: 0.99999994
+        weight0: 1
         weight1: 0
         weight2: 0
         weight3: 0
@@ -1473,7 +1473,7 @@ ScriptedImporter:
         boneIndex3: 4
     - position: {x: 53.227993, y: 1446.772}
       boneWeight:
-        weight0: 0.99999994
+        weight0: 1
         weight1: 0
         weight2: 0
         weight3: 0
@@ -1523,8 +1523,8 @@ ScriptedImporter:
         boneIndex3: 4
     - position: {x: 0.38198853, y: 1180.1431}
       boneWeight:
-        weight0: 0.5643731
-        weight1: 0.43562686
+        weight0: 0.56437314
+        weight1: 0.43562692
         weight2: 0
         weight3: 0
         boneIndex0: 6
@@ -1553,7 +1553,7 @@ ScriptedImporter:
         boneIndex3: 4
     - position: {x: 58.181, y: 1043.101}
       boneWeight:
-        weight0: 0.99999994
+        weight0: 1
         weight1: 0
         weight2: 0
         weight3: 0
@@ -1573,7 +1573,7 @@ ScriptedImporter:
         boneIndex3: 4
     - position: {x: 92.119995, y: 940.699}
       boneWeight:
-        weight0: 0.99999994
+        weight0: 1
         weight1: 0
         weight2: 0
         weight3: 0
@@ -1603,7 +1603,7 @@ ScriptedImporter:
         boneIndex3: 4
     - position: {x: 98.26999, y: 684.568}
       boneWeight:
-        weight0: 0.99999994
+        weight0: 1
         weight1: 0
         weight2: 0
         weight3: 0
@@ -1763,7 +1763,7 @@ ScriptedImporter:
         boneIndex3: 4
     - position: {x: 364, y: 2}
       boneWeight:
-        weight0: 0.99999994
+        weight0: 1
         weight1: 0
         weight2: 0
         weight3: 0
@@ -1821,16 +1821,16 @@ ScriptedImporter:
         boneIndex1: 4
         boneIndex2: 4
         boneIndex3: 4
-    - position: {x: 362, y: 352.12}
+    - position: {x: 367.8259, y: 485.16766}
       boneWeight:
-        weight0: 0.81286055
-        weight1: 0.18713947
+        weight0: 0.8428605
+        weight1: 0.15713948
         weight2: 0
         weight3: 0
         boneIndex0: 9
         boneIndex1: 3
-        boneIndex2: 4
-        boneIndex3: 4
+        boneIndex2: 0
+        boneIndex3: 0
     - position: {x: 379.932, y: 305.297}
       boneWeight:
         weight0: 1
@@ -1922,7 +1922,7 @@ ScriptedImporter:
         boneIndex2: 4
         boneIndex3: 4
     spritePhysicsOutline: []
-    indices: 000000005d00000001000000350000003b000000360000002c000000300000002f0000002c0000002f0000002e0000002c0000002e0000002d000000290000002b0000002a000000280000002c0000002b000000280000002b0000002900000027000000300000002c000000270000002c000000280000002400000027000000260000002400000026000000250000002300000027000000240000002100000027000000230000002100000023000000220000002000000031000000300000002000000030000000270000002000000027000000210000001e00000031000000200000001e000000200000001f000000360000003800000037000000360000003a00000038000000360000003b0000003a000000380000003a000000390000004e00000052000000510000004e000000510000004f0000004c000000520000004e0000004c0000004e0000004d0000004b00000053000000520000004b000000520000004c0000004a00000054000000530000004a000000530000004b00000049000000540000004a0000001b0000001e0000001d0000004800000056000000550000004800000054000000490000004700000056000000480000004600000056000000470000004300000046000000450000004300000045000000440000004200000046000000430000004100000056000000460000004100000046000000420000004000000056000000410000004800000055000000540000001b0000001d0000001c0000001a0000001e0000001b00000019000000310000001e0000000a0000003f0000000c0000000a0000000c0000000b00000009000000560000004000000009000000400000000a0000000800000056000000090000000700000056000000080000000600000057000000560000000600000056000000070000000500000057000000060000000a000000400000003f000000040000005800000057000000030000005900000058000000030000005800000004000000020000005d0000005b000000020000005b0000005a000000020000005a00000059000000020000005900000003000000010000005d00000002000000000000005f0000005e000000000000005e0000005d0000000400000057000000050000004f00000051000000500000000c0000003e0000000d0000000d0000003d0000000e000000190000001e0000001a0000001700000019000000180000001600000019000000170000001500000033000000320000001500000032000000310000001500000031000000190000001500000019000000160000001400000034000000330000001400000033000000150000000c0000003f0000003e000000130000003500000034000000120000003b000000350000001200000035000000130000000f0000003c0000003b0000000f0000003b000000120000000f00000012000000110000000f00000011000000100000000e0000003d0000003c0000000e0000003c0000000f0000000d0000003e0000003d0000001300000034000000140000005b0000005d0000005c000000i
+    indices: 000000005d00000001000000360000003800000037000000350000003b000000360000002c000000300000002f0000002c0000002f0000002e0000002c0000002e0000002d000000290000002b0000002a000000280000002c0000002b000000280000002b0000002900000027000000300000002c000000270000002c000000280000002400000027000000260000002400000026000000250000002300000027000000240000002100000027000000230000002100000023000000220000002000000031000000300000002000000030000000270000002000000027000000210000001e0000003100000020000000360000003a00000038000000360000003b0000003a000000380000003a000000390000003f00000056000000400000004e00000052000000510000004e000000510000004f0000004c000000520000004e0000004c0000004e0000004d0000004b00000053000000520000004b000000520000004c0000004a00000054000000530000004a000000530000004b00000049000000540000004a0000001e000000200000001f0000004800000055000000540000004700000056000000550000004700000055000000480000004600000056000000470000004300000046000000450000004300000045000000440000004200000046000000430000004100000056000000460000004100000046000000420000004000000056000000410000004800000054000000490000001b0000001e0000001d0000001b0000001d0000001c0000001a0000001e0000001b0000000a000000560000003f0000000a0000003f0000000c0000000a0000000c0000000b00000009000000560000000a0000000800000056000000090000000700000056000000080000000600000057000000560000000600000056000000070000000500000057000000060000000c0000003e0000000d000000040000005800000057000000030000005900000058000000030000005800000004000000020000005d0000005b000000020000005b0000005a000000020000005a00000059000000020000005900000003000000010000005d00000002000000000000005f0000005e000000000000005e0000005d0000000400000057000000050000004f00000051000000500000000c0000003f0000003e0000000d0000003e0000003d00000019000000310000001e000000190000001e0000001a0000001700000019000000180000001600000019000000170000001500000033000000320000001500000032000000310000001500000031000000190000001500000019000000160000001400000034000000330000000d0000003d0000000e000000140000003300000015000000130000003400000014000000120000003b000000350000001200000035000000130000000f0000003c0000003b0000000f0000003b000000120000000f00000012000000110000000f00000011000000100000000e0000003d0000003c0000000e0000003c0000000f0000001300000035000000340000005b0000005d0000005c000000i
     edges:
     - {x: 0, y: 1}
     - {x: 0, y: 95}
@@ -2039,27 +2039,27 @@ ScriptedImporter:
     spriteBone:
     - name: ManoIzq
       guid: 840667e95055deb4ab4980532e087ec3
-      position: {x: 239.72896, y: 0.000015897444, z: 0}
-      rotation: {x: 0, y: 0, z: 0.07252754, w: 0.9973664}
-      length: 171.65779
+      position: {x: 239.72899, y: 0.000025674452, z: 0}
+      rotation: {x: 0, y: 0, z: 0.07252756, w: 0.9973664}
+      length: 171.65778
       parentId: 1
       color:
         serializedVersion: 2
         rgba: 4294901888
     - name: BrazoIzq2
       guid: 8b7505307b2b1b9469a4e797c69e0015
-      position: {x: 242.04271, y: 0.00003141198, z: 0}
-      rotation: {x: 0, y: 0, z: 0.050518215, w: 0.9987232}
-      length: 239.72893
+      position: {x: 242.04259, y: 0.00006616139, z: 0}
+      rotation: {x: 0, y: 0, z: 0.050518215, w: 0.99872315}
+      length: 239.72897
       parentId: 2
       color:
         serializedVersion: 2
         rgba: 4294934528
     - name: BrazoIzq1
       guid: 1fc0b35a94f29bc41abe9433e659f875
-      position: {x: 155.26831, y: 669.2435, z: 0}
-      rotation: {x: 0, y: 0, z: -0.697088, w: 0.71698564}
-      length: 242.04271
+      position: {x: 155.26819, y: 669.2435, z: 0}
+      rotation: {x: 0, y: 0, z: -0.6970879, w: 0.71698576}
+      length: 242.04265
       parentId: -1
       color:
         serializedVersion: 2
@@ -2792,8 +2792,8 @@ ScriptedImporter:
     spriteBone:
     - name: Espada
       guid: 92dc9b8cbea95ff4ea162e568bb1c11e
-      position: {x: 85.31116, y: 1271.6901, z: 0}
-      rotation: {x: 0, y: 0, z: -0.71193355, w: 0.70224684}
+      position: {x: 85.310974, y: 1271.69, z: 0}
+      rotation: {x: 0, y: 0, z: -0.71193343, w: 0.70224696}
       length: 1259.3561
       parentId: -1
       color:
@@ -3602,16 +3602,16 @@ ScriptedImporter:
     - name: Spine1
       guid: dcc57982a4751694fb0714efbac2f97b
       position: {x: 181.12349, y: -0.00004411455, z: 0}
-      rotation: {x: 0, y: 0, z: -0.003009968, w: 0.99999547}
-      length: 210.2591
+      rotation: {x: 0, y: 0, z: -0.0030050133, w: 0.99999547}
+      length: 210.25911
       parentId: 0
       color:
         serializedVersion: 2
         rgba: 4278255615
     - name: Spine2
       guid: ff6b03fba07f7684f89ba4af8193e2b7
-      position: {x: 210.2591, y: -0.0000564108, z: 0}
-      rotation: {x: 0, y: 0, z: -0.027922902, w: 0.99961007}
+      position: {x: 210.25911, y: -0.0021216224, z: 0}
+      rotation: {x: 0, y: 0, z: -0.027927706, w: 0.99960995}
       length: 143.39998
       parentId: 1
       color:
@@ -3619,8 +3619,8 @@ ScriptedImporter:
         rgba: 4278255360
     - name: Cuello
       guid: 66d3b6ae9ae75f142817781e0dc6d001
-      position: {x: 143.4, y: -0.000020938858, z: 0}
-      rotation: {x: 0, y: 0, z: -0.108001806, w: 0.9941507}
+      position: {x: 143.40002, y: -0.000079323894, z: 0}
+      rotation: {x: 0, y: 0, z: -0.1080021, w: 0.9941507}
       length: 64.546715
       parentId: 2
       color:
@@ -3628,8 +3628,8 @@ ScriptedImporter:
         rgba: 4294967040
     - name: Cabeza
       guid: 8bb59378c553a454a89659fb40def5f4
-      position: {x: 64.54676, y: 0.00000018291394, z: 0}
-      rotation: {x: 0, y: 0, z: 0.22625731, w: 0.97406757}
+      position: {x: 64.54666, y: -0.0000026871276, z: 0}
+      rotation: {x: 0, y: 0, z: 0.22625743, w: 0.97406757}
       length: 707.74744
       parentId: 3
       color:
@@ -3638,25 +3638,25 @@ ScriptedImporter:
     - name: BrazoDer1
       guid: b618a204e95fbcf47b1753ba78a1b5e0
       position: {x: 95.700455, y: 289.63748, z: 0}
-      rotation: {x: 0, y: -0, z: 0.99672174, w: 0.08090627}
-      length: 278.94687
+      rotation: {x: 0, y: -0, z: 0.99672174, w: 0.080905914}
+      length: 278.94684
       parentId: 2
       color:
         serializedVersion: 2
         rgba: 4294902015
     - name: BrazoDer2
       guid: c7e1c6b185c292c41a17077a02d848dc
-      position: {x: 278.94678, y: 0.00003244637, z: 0}
-      rotation: {x: 0, y: 0, z: 0.19566864, w: 0.9806701}
-      length: 287.05295
+      position: {x: 278.94678, y: -0.00018261575, z: 0}
+      rotation: {x: 0, y: 0, z: 0.19566824, w: 0.98067015}
+      length: 287.053
       parentId: 5
       color:
         serializedVersion: 2
         rgba: 4278223103
     - name: ManoDer
       guid: 62682ecad90d2cd46998f56b4a84a093
-      position: {x: 287.053, y: -0.000033393924, z: 0}
-      rotation: {x: 0, y: 0, z: 0.0035463017, w: 0.99999374}
+      position: {x: 287.05298, y: -0.000008469604, z: 0}
+      rotation: {x: 0, y: 0, z: 0.003546387, w: 0.99999374}
       length: 129.16556
       parentId: 6
       color:
@@ -3666,24 +3666,24 @@ ScriptedImporter:
       guid: 1fc0b35a94f29bc41abe9433e659f875
       position: {x: 135.56664, y: -265.1133, z: 0}
       rotation: {x: 0, y: -0, z: -0.9989874, w: 0.044991516}
-      length: 242.0427
+      length: 242.04263
       parentId: 2
       color:
         serializedVersion: 2
         rgba: 4286578432
     - name: BrazoIzq2
       guid: 8b7505307b2b1b9469a4e797c69e0015
-      position: {x: 242.04262, y: 0.00005388613, z: 0}
-      rotation: {x: 0, y: 0, z: 0.050518233, w: 0.99872315}
-      length: 239.72894
+      position: {x: 242.04257, y: 0.0000994417, z: 0}
+      rotation: {x: 0, y: 0, z: 0.050518237, w: 0.99872315}
+      length: 239.72899
       parentId: 8
       color:
         serializedVersion: 2
         rgba: 4294934528
     - name: ManoIzq
       guid: 840667e95055deb4ab4980532e087ec3
-      position: {x: 239.72897, y: -0.000091473456, z: 0}
-      rotation: {x: 0, y: 0, z: 0.072527565, w: 0.9973664}
+      position: {x: 239.72899, y: -0.000107627886, z: 0}
+      rotation: {x: 0, y: 0, z: 0.07252757, w: 0.9973664}
       length: 171.65779
       parentId: 9
       color:
@@ -3702,33 +3702,33 @@ ScriptedImporter:
       guid: 49c162b21978c48438721065f94b1448
       position: {x: -65.69049, y: 142.16122, z: 0}
       rotation: {x: 0, y: -0, z: -0.9993659, w: 0.035606325}
-      length: 304.16074
+      length: 304.16077
       parentId: 0
       color:
         serializedVersion: 2
         rgba: 4278255615
     - name: PiernaDer2
       guid: 356cf2e9aa82a834bb85e2658878b453
-      position: {x: 304.16074, y: 0.00007038461, z: 0}
+      position: {x: 304.16077, y: 0.00012909312, z: 0}
       rotation: {x: 0, y: 0, z: -0.028229667, w: 0.9996015}
-      length: 278.0997
+      length: 278.09973
       parentId: 12
       color:
         serializedVersion: 2
         rgba: 4278255360
     - name: PieDer1
       guid: ab9939b2cc376134da03d73498ec72ea
-      position: {x: 278.09967, y: 0.0001838493, z: 0}
-      rotation: {x: 0, y: 0, z: 0.2607209, w: 0.9654142}
-      length: 55.26246
+      position: {x: 278.0997, y: 0.00018294173, z: 0}
+      rotation: {x: 0, y: 0, z: 0.26072118, w: 0.96541417}
+      length: 55.2625
       parentId: 13
       color:
         serializedVersion: 2
         rgba: 4294967040
     - name: PieDer2
       guid: f4d26ae844f23bb4c8e6a02a53b314ab
-      position: {x: 55.2625, y: 0.000022899205, z: 0}
-      rotation: {x: 0, y: 0, z: 0.49510255, w: 0.86883456}
+      position: {x: 55.262512, y: -0.00001706993, z: 0}
+      rotation: {x: 0, y: 0, z: 0.4951024, w: 0.8688346}
       length: 81.92588
       parentId: 14
       color:
@@ -3738,14 +3738,14 @@ ScriptedImporter:
       guid: 2470d7da602ff8b4eae6428ea77b774e
       position: {x: -49.587982, y: -129.61914, z: 0}
       rotation: {x: 0, y: -0, z: 0.99973583, w: 0.02298363}
-      length: 301.50647
+      length: 301.50644
       parentId: 0
       color:
         serializedVersion: 2
         rgba: 4294902015
     - name: PiernaIzq2
       guid: a4f0e505ab38b7c4e8b014804d4f02f2
-      position: {x: 301.5064, y: 0.00000094152915, z: 0}
+      position: {x: 301.50638, y: -0.000000460906, z: 0}
       rotation: {x: 0, y: 0, z: 0.01837716, w: 0.99983114}
       length: 293.5452
       parentId: 16
@@ -3754,17 +3754,17 @@ ScriptedImporter:
         rgba: 4278190335
     - name: PieIzq1
       guid: 47988efa9f03e194889369aa268b4621
-      position: {x: 293.54523, y: -0.00007276613, z: 0}
-      rotation: {x: 0, y: 0, z: 0.27874386, w: 0.96036553}
-      length: 57.775253
+      position: {x: 293.54523, y: -0.00007304735, z: 0}
+      rotation: {x: 0, y: 0, z: 0.27874374, w: 0.96036553}
+      length: 57.775284
       parentId: 17
       color:
         serializedVersion: 2
         rgba: 4278255488
     - name: PieIzq2
       guid: a74f117306f21cf4c804f1942d95b886
-      position: {x: 57.775314, y: 0.00003176088, z: 0}
-      rotation: {x: 0, y: 0, z: 0.47416013, w: 0.8804387}
+      position: {x: 57.775345, y: 0.000045416084, z: 0}
+      rotation: {x: 0, y: 0, z: 0.4741602, w: 0.8804386}
       length: 76.48958
       parentId: 18
       color:
